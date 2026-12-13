@@ -63,19 +63,6 @@ when_not_coding: [Road cycling, Baseball, Hiking]
 
 ---
 
-<!-- GitHub Stats -->
-<h3>GitHub Stats</h3>
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=MichaelNovotny10&show_icons=true&theme=tokyonight" />
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=MichaelNovotny10&theme=transparent&hide_border=true&ring=c44d34&fire=c44d34&currStreakLabel=c44d34&sideLabels=888888&dates=888888&sideNums=ffffff&currStreakNum=ffffff" />
-</div>
-
-<br/>
-
 <!-- Snake animation -->
 <h3>Contribution Snake</h3>
 
